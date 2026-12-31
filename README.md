@@ -31,17 +31,17 @@ Key Features
 
 • Local Data Storage – Save account and transaction information using browser Local Storage.
 
-Technologies Used
----
-Technology	Purpose
----
-React.js	Building interactive user interfaces
-JavaScript	Application logic and financial calculations
-HTML5	Structuring the web application
-CSS3	Styling and responsive layouts
-Vite	Frontend development and build tool
-ESLint	Maintaining code quality
-Local Storage	Storing account and transaction information
+## Technologies Used
+
+| Technology | Purpose |
+|:---|:---|
+| React.js | Building interactive user interfaces |
+| JavaScript | Application logic and functionality |
+| HTML5 | Structuring the web application |
+| CSS3 | Styling and responsive design |
+| Vite | Development and build tool |
+| ESLint | Maintaining code quality |
+| Local Storage | Saving account and transaction data |
 
 How FinTrack Works
 ---
