@@ -1,77 +1,72 @@
 # FinTrack — Personal Finance Dashboard
 
 Take Control of Your Money. Track Every Rupee. Plan Better.
+FinTrack is a personal finance management web application designed to help users organize their finances, monitor income and expenses, and manage balances across multiple accounts.
 
-FinTrack is a personal finance management web application designed to help users organize their finances, monitor income and expenses, and track balances across multiple accounts.
-
-It provides a simple and interactive dashboard where users can record financial transactions, manage their accounts and understand their spending through transaction history and financial reports.
-
+The application provides an interactive dashboard where users can record financial transactions, manage accounts, track spending and understand their financial activities in one place.
+---
 About the Project
-
 Managing personal finances becomes easier when income, expenses and account balances are organized in one place.
 
-FinTrack aims to simplify this process by providing a centralized platform for tracking everyday financial activities. Users can create different accounts, record transactions and monitor their available balances based on the financial details they enter.
+FinTrack is designed to simplify everyday financial management by providing a centralized platform to maintain financial records. Users can create multiple accounts, record income and expenses, monitor balances and review their transaction history.
 
-The application focuses on simplicity, clarity and convenient financial tracking.
-
+The application focuses on simplicity, usability and efficient financial tracking.
+-----
 Key Features
+• Multiple Account Management – Add and manage different financial accounts.
 
-• Multiple Accounts: Add and manage different financial accounts.
+• Opening Balance – Set an initial balance for each account.
 
-• Opening Balance: Set an initial balance for each account.
+• Income Tracking – Record and monitor income transactions.
 
-• Income Tracking: Record and monitor income transactions in Indian rupees (₹).
+• Expense Tracking – Keep track of everyday expenses.
 
-• Expense Tracking: Record and manage everyday expenses.
+• Automatic Balance Calculation – Calculate account balances based on income and expenses.
 
-• Balance Calculation: Automatically calculate current balances based on recorded transactions.
+• Transaction Management – View, edit and delete recorded transactions.
 
-• Transaction History: View previously recorded income and expense details.
+• Financial Reports – Understand financial activities through visual reports and charts.
 
-• Edit Transactions: Update existing transaction information.
-
-• Delete Transactions: Remove transactions when needed.
-
-• Financial Reports: Understand financial activities through reports and charts.
-
-• Local Data Storage: Save account and transaction information using browser Local Storage.
-
+• Local Data Storage – Save account and transaction information using browser Local Storage.
+----
 Technologies Used
-
-• React.js: Used to build interactive user interfaces.
-
-• JavaScript: Used to implement application logic and financial calculations.
-
-• HTML5: Used to structure the web application.
-
-• CSS3: Used to style the dashboard and its components.
-
-• Vite: Used as the frontend development and build tool.
-
-• ESLint: Used to maintain code quality.
-
-• Local Storage: Used to save account and transaction information in the browser.
-
+Technology	Purpose
+React.js	Building interactive user interfaces
+JavaScript	Application logic and financial calculations
+HTML5	Structuring the web application
+CSS3	Styling and responsive layouts
+Vite	Frontend development and build tool
+ESLint	Maintaining code quality
+Local Storage	Storing account and transaction information
+----
+How FinTrack Works
+1. Create Accounts: Add different financial accounts and enter their opening balances.
+2. Record Transactions: Add income and expense details.
+3. Track Balances: View updated account balances based on recorded transactions.
+4. Manage Transactions: Review, edit or delete existing transaction records.
+5. View Financial Reports: Understand financial activities through available reports and charts.
+----
 Balance Calculation
-
 FinTrack calculates the current account balance using the following formula:
 
 Current Balance = Opening Balance + Total Income − Total Expenses
 
-All financial information is entered manually by the user, and balances are calculated using the recorded transactions.
-
+This helps users monitor their available balance based on the transactions they have recorded.
+----
 Project Objective
+The main objective of FinTrack is to provide a simple and convenient platform for personal financial management.
 
-The main objective of FinTrack is to make personal financial management simple and accessible.
+The project aims to:
 
-The project focuses on:
+• Simplify income and expense tracking.
 
-• Organizing multiple financial accounts in one place.
+• Organize multiple financial accounts.
 
-• Keeping track of income and expenses.
+• Provide clear transaction records.
 
-• Monitoring account balances.
+• Help users monitor their financial balances.
 
+• Present financial information in an understandable format.
 • Maintaining transaction records.
 
 • Understanding financial activities through reports and charts.
